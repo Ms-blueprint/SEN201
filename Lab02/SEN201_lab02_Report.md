@@ -64,7 +64,7 @@ The organization should establish documented coding standards, conduct code revi
 
 The diagram illustrates the progression from Level 1 (Initial) to Level 2 (Repeatable) through planning and tracking, change control and quality assurance.
 
-![Process maturity progression from Level 1 to Level 2]Lab02/figure 1.jpeg
+![Process maturity progression from Level 1 to Level 2] *figure 1.jpeg*
 
 Figure 1: Vertical progression from Level 1 (Initial) through the three improvement steps to Level 2 (Repeatable).
 
